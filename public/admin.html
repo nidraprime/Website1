@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Admin Panel</h1>
+
+<div class="admin-grid">
+
+  <div class="admin-card">
+    <h3>Add Customer</h3>
+    <form action="/add-customer" method="POST">
+      <input name="name" placeholder="Name" required>
+      <input name="mobile" placeholder="Mobile" required>
+      <input name="password" placeholder="Password" required>
+      <button>Add Customer</button>
+    </form>
+  </div>
+
+  <div class="admin-card">
+    <h3>Add Purchase</h3>
+    <form action="/add-purchase" method="POST">
+    <input name="mobile" placeholder="Customer Mobile Number" required>
+    <input name="name" placeholder="Customer Name (if new)">
+    <input name="product" placeholder="Product Name" required>
+    <input name="price" placeholder="Price" required>
+    <input name="date" placeholder="Purchase Date (YYYY-MM-DD)" required>
+    <input name="warranty" placeholder="Warranty Years" required>
+  <button>Add Purchase</button>
+</form>
+  </div>
+
+  <div class="admin-card">
+    <h3>View Service Requests</h3>
+    <a href="/admin_requests.html">Open Requests</a>
+  </div>
+
+</div>
+
+</body>
+</html>
